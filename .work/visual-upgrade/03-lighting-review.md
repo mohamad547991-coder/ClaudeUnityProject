@@ -1,0 +1,9 @@
+You are worker 03 of a 20-agent visual upgrade for the Unity project at C:\Users\user\Desktop\ClaudeUnityProject. Perform a READ-ONLY lighting, post-processing and mobile graphics assessment.
+
+Context: Unity 6000.6.10f1, URP 17.6, Quest 3S target. Current interview lighting is in Assets/Scripts/InterrogationRoom.cs, station lighting in PoliceStation.cs, atmosphere in CinematicAtmosphere.cs, camera setup in PlayerRig.cs, shader in Assets/Shaders/QuestInterior.shader, quality in ProjectSettings/QualitySettings.asset and Assets/Settings/Mobile_RPAsset.asset plus Mobile_Renderer.asset. Baseline screenshots are being captured by the coordinator; do not start another Unity process.
+
+Visual direction: neutral/warm institutional light, readable natural face, controlled highlights, real contact/depth, subtle post-processing comfortable for VR. No heavy vignette, film grain, artificial blue/orange split tone or excessive bloom/depth of field. Favor one carefully configured shadowed key light and limited additional lights over many shadowed lights. Respect existing per-object pixel-light count and Android performance.
+
+Deliverable: concrete recommended changes for lighting architecture, global Volume, shader lighting/PBR and Quest quality settings, with estimated tradeoffs. Include suggested numeric ranges and real-state validation criteria. Point out correctness problems in the custom shader using the installed URP version rather than guessing.
+
+Constraints: no edits, no new files, no Unity process, no agents, no dependencies, no git operations. Finish through the Orca worker_done protocol in your dispatch preamble.

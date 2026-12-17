@@ -1,0 +1,30 @@
+Arabic stock dialogue recordings
+===============================
+
+The Arabic WAV clips in Assets/Resources/Dialogue were synthesized locally from
+project-authored fictional dialogue using the installed Windows voice
+"Microsoft Naayf" (Arabic, Saudi Arabia; ar-SA). The project distributes the
+resulting dialogue recordings only. Microsoft voice binaries, voice models,
+Windows speech engines, and Windows SDK assemblies are not redistributed.
+
+The recordings are synthetic speech. Naayf is a built-in Windows speech voice,
+not a custom clone of the person in the user-provided reference photograph.
+These are fixed local fallback recordings. Live Arabic conversation uses the
+separately configured conversation service and its configured synthetic voice.
+
+Generation tool: Tools/Bake-ArabicDialogue.ps1 (Windows System.Speech API).
+Recording format: 22,050 Hz, mono, PCM signed 16-bit WAV. Unity compresses these
+recordings for the application. Minor SSML pace and pitch adjustments are used
+for the fictional character's scripted emotional reactions.
+
+Microsoft Windows is proprietary software. This notice does not grant a license
+to Microsoft's voice engine or claim that its voice model has an open-source
+license. Generating recordings requires a properly licensed Windows system.
+
+Primary documentation:
+https://support.microsoft.com/en-us/accessibility/windows/narrator/appendix-a-supported-languages-and-voices
+https://learn.microsoft.com/en-us/dotnet/api/system.speech.synthesis.speechsynthesizer.setoutputtowavefile
+https://learn.microsoft.com/en-us/dotnet/api/system.speech.synthesis.speechsynthesizer.speakssml
+
+The researched Piper Kareem model and Vosk Arabic MGB2 model in .work are not
+used by this release and are not included in the APK or source distribution.

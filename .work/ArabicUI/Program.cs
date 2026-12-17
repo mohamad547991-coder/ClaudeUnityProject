@@ -1,0 +1,14 @@
+using CuratorStudy;
+using System.Text;
+Console.OutputEncoding = Encoding.UTF8;
+string salam="\u0633\u0644\u0627\u0645";
+if(ArabicShaping.Shape(salam)!="\uFEE1\uFEFC\uFEB3")throw new Exception("Arabic contextual lam-alef forms incorrect");
+if(ArabicShaping.Shape("\u0644\u0627 \u0644\u0623 \u0644\u0625 \u0644\u0622")!="\uFEF5 \uFEF9 \uFEF7 \uFEFB")throw new Exception("Lam-alef variants incorrect");
+if(!ArabicShaping.Shape("\u0639\u0645\u0631\u064a 42 \u0633\u0646\u0629").Contains("42"))throw new Exception("European digits reversed");
+if(!ArabicShaping.Shape("\u0627\u0644\u062c\u0647\u0627\u0632 Quest 3S \u062c\u0627\u0647\u0632").Contains("Quest 3S"))throw new Exception("Latin mixed run reversed");
+if(!ArabicShaping.Shape("\u0627\u0644\u0631\u0642\u0645 \u0661\u0662\u0663\u0664").Contains("\u0661\u0662\u0663\u0664"))throw new Exception("Arabic-Indic digits reversed");
+if(ArabicShaping.Shape("Hello Quest 3S")!="Hello Quest 3S")throw new Exception("English changed");
+if(ArabicShaping.Shape("\u0628\u200c\u062a")!="\uFE95\uFE8F")throw new Exception("ZWNJ joining break ignored");
+if(ArabicShaping.Shape("\u0628\u200d\u062a")!="\uFE96\uFE91")throw new Exception("ZWJ joining ignored");
+if(!ArabicShaping.Shape("\u0633\u064e\u0644\u0627\u0645").Contains("\uFEB3\u064E"))throw new Exception("Diacritic detached from its glyph");
+Console.WriteLine("9 SHAPING CHECKS PASSED");

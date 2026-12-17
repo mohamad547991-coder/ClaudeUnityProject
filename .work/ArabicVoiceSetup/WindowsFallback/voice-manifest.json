@@ -1,0 +1,173 @@
+{
+  "clips": [
+    {
+      "id": "name",
+      "bytes": 139144,
+      "text": "اسمي إلياس كورفين.",
+      "voice": "Microsoft Naayf",
+      "sha256": "07204f5d72ff3a2bf02b43d989c09fb58623130f37426c61349aa401f7fb216d"
+    },
+    {
+      "id": "age",
+      "bytes": 153028,
+      "text": "عمري اثنان وأربعون عامًا.",
+      "voice": "Microsoft Naayf",
+      "sha256": "0ae5016b08bd9d47c08c5e2ce86b8564fad8cef14b53614fd1437585cdba628e"
+    },
+    {
+      "id": "occupation",
+      "bytes": 330710,
+      "text": "أعمل في حسابات المعرض. أتابع الإيصالات والمدفوعات والسجلات.",
+      "voice": "Microsoft Naayf",
+      "sha256": "c9c9487b0553bcf3d2e475c55a7589521ba33c0278c67ece1aa6870cea06c5d5"
+    },
+    {
+      "id": "welfare",
+      "bytes": 341306,
+      "text": "لست مصابًا. أشعر بيديّ، وأفهم أن هذه المقابلة مسجلة.",
+      "voice": "Microsoft Naayf",
+      "sha256": "faabdc5ada77d7294d31d186942544ae00093c5a41edb39275547aa657f04f0c"
+    },
+    {
+      "id": "welfare_hurt",
+      "bytes": 394214,
+      "text": "أنا خائف بعد ما حدث. أحتاج إلى لحظة كي أهدأ، وما زلت أشعر بيديّ.",
+      "voice": "Microsoft Naayf",
+      "sha256": "98d61be38be79cc4df1dc60ef99c140f0bd50da793813f7ee6379b71ef8ed131"
+    },
+    {
+      "id": "account",
+      "bytes": 407874,
+      "text": "كنت في المعرض قبل منتصف الليل. لم أذهب إلى بيت القوارب، ولم أقلّد تلك التوقيعات.",
+      "voice": "Microsoft Naayf",
+      "sha256": "b34e0064ca4e1f1c952c7ef38d9d2bac2dd96b4443a9773c331cd2e9d23eaacd"
+    },
+    {
+      "id": "evidence",
+      "bytes": 414058,
+      "text": "نعم، كنت هناك. خفت أن أقول ذلك، لكنني ما زلت أنكر تزوير الإيصالات.",
+      "voice": "Microsoft Naayf",
+      "sha256": "262f93a7422fd3b6370575bd60ffbf4084126e4c6b782fcae93068d1af02e3cb"
+    },
+    {
+      "id": "calm",
+      "bytes": 341082,
+      "text": "حسنًا، سأحاول أن أهدأ. تحدث معي بهدوء، من فضلك.",
+      "voice": "Microsoft Naayf",
+      "sha256": "0b8643e3573c85897f039ac3f29e80e5e4739b7d3c91b7bfea6192c8e31048a4"
+    },
+    {
+      "id": "distress",
+      "bytes": 347916,
+      "text": "أرجوك توقف. أنا خائف. أعطني لحظة لألتقط أنفاسي.",
+      "voice": "Microsoft Naayf",
+      "sha256": "54155a2fbc34d650d3870c5ecf71c7e96adf8edd65dd5475bc4a5ad7acb74f2f"
+    },
+    {
+      "id": "unknown",
+      "bytes": 295228,
+      "text": "لم أفهم كلامك جيدًا. هل يمكنك إعادة السؤال بوضوح؟",
+      "voice": "Microsoft Naayf",
+      "sha256": "1f3ce1a47f7572b3e38cd826cbf8128ddffa4f785b46d8f74ce6bbfc38b1cf14"
+    },
+    {
+      "id": "greeting",
+      "bytes": 367106,
+      "text": "نعم، أسمعك. أنا إلياس كورفين. يمكنك أن تسألني بالعربية.",
+      "voice": "Microsoft Naayf",
+      "sha256": "03c6ee3e7acbcb4e1150b7e819556cc45defdfa15b0cf68f8753cd694f97eab8"
+    },
+    {
+      "id": "feelings",
+      "bytes": 310438,
+      "text": "أنا متوتر. أريد أن أفهم ما يحدث، وكم سأبقى هنا.",
+      "voice": "Microsoft Naayf",
+      "sha256": "c741182940421636339b0ebeb1d34649bf418a39d600e5ffab93f73296ff38ba"
+    },
+    {
+      "id": "feelings_distressed",
+      "bytes": 369078,
+      "text": "أنا خائف، وأجد صعوبة في التركيز. دعني ألتقط أنفاسي قليلًا.",
+      "voice": "Microsoft Naayf",
+      "sha256": "abe100722cab35c005dea3d3edfaf52a2f6f1b150e2c595656664871accaf87c"
+    },
+    {
+      "id": "water",
+      "bytes": 313090,
+      "text": "نعم، قليل من الماء سيساعدني. شكرًا لأنك سألت.",
+      "voice": "Microsoft Naayf",
+      "sha256": "47836c8138db481743dc09aa9d3af73b474a5665dad39d594b6acb03ae869bdd"
+    },
+    {
+      "id": "break",
+      "bytes": 287072,
+      "text": "شكرًا. استراحة قصيرة ستساعدني على ترتيب أفكاري.",
+      "voice": "Microsoft Naayf",
+      "sha256": "026f754c7dd3794a5410e7fe87b60594ffa604ec9c717b1ee5a29a8224d08a04"
+    },
+    {
+      "id": "voss",
+      "bytes": 364670,
+      "text": "عملت لدى فوس في المعرض. كنت مسؤولًا عن الحسابات، وأراه معظم أيام العمل.",
+      "voice": "Microsoft Naayf",
+      "sha256": "38e1e3f0519ead6223b50f850833a0267396d78ae9dffd1a3c1bca0c4948209a"
+    },
+    {
+      "id": "detention",
+      "bytes": 368408,
+      "text": "أحضرتموني بسبب اختفاء صاحب المعرض والإيصالات. أريد أن أشرح ما أعرفه.",
+      "voice": "Microsoft Naayf",
+      "sha256": "1c264decc5ef0d3024ab32c7de9c8e65186cd6f1ca2e9a6a1cce404f33feeaa0"
+    },
+    {
+      "id": "welfare_first",
+      "bytes": 427484,
+      "text": "قبل أن نبدأ، هل يمكنك التأكد من راحتي ومن هذه الأصفاد؟ بعدها سأخبرك بما أتذكر.",
+      "voice": "Microsoft Naayf",
+      "sha256": "8cfcef72a5623fb33151327eed9bfac803272924391a358b2f775a02ffb12868"
+    },
+    {
+      "id": "account_first",
+      "bytes": 260826,
+      "text": "دعني أقدم روايتي أولًا، ثم نراجع ما وجدتموه.",
+      "voice": "Microsoft Naayf",
+      "sha256": "6646fad693c03242b037c0f0e01668b55e1557f47748f9aebd881458b5684f56"
+    },
+    {
+      "id": "evidence_missing",
+      "bytes": 361362,
+      "text": "أي أدلة تقصد؟ أحضر سجل الحسابات والصورة والوصية كي نراجعها.",
+      "voice": "Microsoft Naayf",
+      "sha256": "e35381a19a4f7112f536463376776f65dc1dea9287c3aa3ee77e245e5754f538"
+    },
+    {
+      "id": "case_closed",
+      "bytes": 364892,
+      "text": "تم تسجيل نتيجة هذه القضية. ما زال بإمكاني الإجابة عن أسئلتك الشخصية.",
+      "voice": "Microsoft Naayf",
+      "sha256": "5e03076d038885343d2d9597f61987799e189bce1b33d8b595730f842d5df79e"
+    },
+    {
+      "id": "distress_again",
+      "bytes": 383636,
+      "text": "أرجوك توقف. لا أستطيع التفكير بوضوح وأنا خائف. دعني أتنفس.",
+      "voice": "Microsoft Naayf",
+      "sha256": "03f01889185f773ebf697a18ff9d26c423633a2893eb8030ba2c452903aa3a8a"
+    },
+    {
+      "id": "connection_lost",
+      "bytes": 419108,
+      "text": "الاتصال بخدمة المحادثة غير متاح الآن. يمكنك إعادة المحاولة بعد التأكد من الاتصال.",
+      "voice": "Microsoft Naayf",
+      "sha256": "f50124f27cf474c7ef3a71311b69a4220ab36b8f071e7bfde6d1ea8f899cf6f8"
+    }
+  ],
+  "sampleRate": 22050,
+  "input": "C:\\Users\\User\\Desktop\\ClaudeUnityProject\\Assets\\Resources\\Dialogue\\lines.json",
+  "channels": 1,
+  "engine": "Windows System.Speech",
+  "bits": 16,
+  "syntheticVoice": true,
+  "locale": "ar-SA",
+  "voice": "Microsoft Naayf"
+}

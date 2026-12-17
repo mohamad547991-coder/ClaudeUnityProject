@@ -1,0 +1,8 @@
+{
+  "voice": "Algieba",
+  "baseStyle": "Native Arabic-speaking adult man in his early forties. Warm, grounded middle-low register, clear consonants, natural conversational pacing and short pauses at punctuation. Accessible Arabic with a light Levantine accent. Speak to a nearby person at normal conversational volume, with a steady voiced tone. Understated, believable acting. Avoid a newsreader cadence, exaggerated drama, forced rasp, persistent whispering or excessive breathiness. Keep the same vocal identity throughout.",
+  "neutral": "Reserved and watchful, answering plainly.",
+  "calm": "A little more settled, still serious and tired; do not become cheerful.",
+  "anxious": "Mild tension and a brief hesitation, with words remaining clear and fully voiced.",
+  "distressed": "Upset and vulnerable, with restrained strain and measured breaths; intelligible words, no screaming or sobbing over the sentence."
+}

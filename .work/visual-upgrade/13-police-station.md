@@ -1,0 +1,9 @@
+Improve the police-station environment in C:\Users\user\Desktop\ClaudeUnityProject. You own ONLY Assets/Scripts/PoliceStation.cs. Do not edit other files, lighting code, shaders or settings.
+
+Unity 6000.6.10f1, URP 17.6, Quest 3S. Read the whole file plus SceneBuilder.cs, InteriorDetails.cs, CharacterAvatar.cs, RoomLocomotion.cs and Assets/Editor/VisualUpgradeAudit.cs. Baselines: Logs/audit/shot_32_reception_approach.png, shot_33_reception_desk.png, shot_36_investigation_office.png, shot_37_briefing_room.png and shot_39_holding_detail.png.
+
+Improve architectural finish and furniture readability with believable bevel/trim transitions, reception-desk construction, chairs, filing cabinets, doors and intentionally shaped plant leaves instead of generic flattened spheres. Make the reception a strong first impression using restrained natural materials and composition. Keep Arabic CID logo and existing meaningful signs unchanged; do not invent wall notices. Preserve station dimensions, doors, custody cells, character placement, teleporter area and all interactive components.
+
+Do not change CeilingLight, localLights, EnableReviewLights, light colors/intensities/ranges/shadows or RenderSettings; worker 16 owns lighting. Do not change CharacterAvatar APIs. Avoid a large increase in renderer count: use combined simple meshes for repeated detail where worthwhile and no per-frame allocations. Existing station is ~900 total scene renderers. All new geometry needs valid normals/tangents if bump mapped.
+
+Coordinator compiles/runs Unity. Report exact visible improvements and any collision or performance considerations. No Unity process, git, agents, tests edits or dependencies. Finish with Orca worker_done per your preamble.

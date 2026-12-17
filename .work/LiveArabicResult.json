@@ -1,0 +1,12 @@
+{
+  "success": false,
+  "test": "live Arabic HTTP voice round trip",
+  "physicalQuestTest": false,
+  "stage": "transcription",
+  "errorClass": "RateLimitError",
+  "statusCode": 429,
+  "providerCode": "credit_balance_exhausted",
+  "httpStatus": 429,
+  "elapsedSeconds": 2.74,
+  "localError": "upstream_busy"
+}

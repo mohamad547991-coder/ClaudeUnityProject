@@ -1,0 +1,9 @@
+Implement restrained additive character visual motion for C:\Users\user\Desktop\ClaudeUnityProject. You own ONLY new Assets/Scripts/CharacterMotionLayer.cs. Do not edit other files.
+
+Unity 6000.6.10f1, Quest 3S. Read Assets/Scripts/CharacterAvatar.cs (especially AnimateFace, SetPoseBlend, AddWalkLayer and LookToward), SuspectController.cs and DetaineeReaction.cs. Existing facial blinking, glance, breathing and walking must keep working; do not overwrite their results or use Animator assets.
+
+API: public sealed class CharacterMotionLayer : MonoBehaviour with public static CharacterMotionLayer Attach(CharacterAvatar avatar) and public void Apply(float stress, float reassurance, float speech). Attach is idempotent, stores initial rest references safely, allocates no per-frame garbage and works for standing/officer/seated avatars. Coordinator adds Attach at end of CharacterAvatar.Build and calls Apply at end of AnimateFace each frame.
+
+Goal a restrained secondary visual layer: slight asymmetrical finger/hand relaxation, small shoulder settling, occasional natural gaze/eyelid variation only if not conflicting with existing motions. All motion must be small, smooth and compatible with handcuffs, escort and ragdoll. No large procedural gestures, camera motion or random motion every frame. If existing animation ordering makes a particular layer unsafe, omit that layer. Preserve public pose/walk APIs and hit colliders. Do not change gameplay, state or timing.
+
+Read Assets/Editor/VisualUpgradeAudit.cs: it checks CharacterMotionLayer by name. Add no dependencies and run no Unity process. Explain precisely where coordinator should integrate Attach/Apply and any ordering requirement. No git or agents. Finish with Orca worker_done per your preamble.

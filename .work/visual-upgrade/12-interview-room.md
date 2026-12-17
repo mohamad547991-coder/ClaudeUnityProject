@@ -1,0 +1,9 @@
+Improve interview-room architecture/furniture visuals in C:\Users\user\Desktop\ClaudeUnityProject. You own ONLY Assets/Scripts/InterrogationRoom.cs. Do not edit lighting, post-processing, shaders or any other existing file.
+
+Unity 6000.6.10f1, URP 17.6, Quest 3S. Read Assets/Editor/VisualUpgradeAudit.cs, SceneBuilder.cs, InteriorDetails.cs, InterviewProps.cs, RoomLocomotion.cs and InterviewDoor.cs. Baseline: Logs/audit/shot_30_interview_wide.png, shot_02_desk.png, shot_21_suspect_face.png and shot_10_door_wall.png. Current room feels like plain primitives with flat trim and sparse furniture.
+
+Improve believable geometry at conversation distance: more convincing layered wall/wainscot edges, baseboards and ceiling grid alignment, table edge/cable/leg detail and chair upholstery/piping; restrained contact/grounding if appropriate. Keep the institutional palette and layout. Add a few strong details, not hundreds of tiny draw calls. Preserve ALL collision, door opening, walking/teleport space, SecurityScenario.Create(Seat,true), CustodyEntrance and exact gameplay positions unless there is a documented visual-only offset that cannot affect interactions.
+
+Do not change LightAt, light intensities/colors/shadows, RenderSettings, camera or scene population: worker 16 owns lighting and worker 17 post-processing. Keep Material APIs compatible with other workers. Do not modify props owned by worker 14 or shared InteriorDetails owned by worker 15. Use Build helpers and RuntimeAssets correctly. No per-frame work or new dependencies.
+
+Coordinator integrates and runs Unity. Report visible changes and any checks requiring screenshot confirmation. No git, agents or Unity processes. Finish with Orca worker_done per your preamble.

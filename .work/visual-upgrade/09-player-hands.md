@@ -1,0 +1,7 @@
+Improve the player's articulated hands in C:\Users\user\Desktop\ClaudeUnityProject. You own ONLY Assets/Scripts/VRHands.cs. Do not edit other existing files.
+
+Unity 6000.6.10f1, URP 17.6, Quest 3S. Read the complete existing file and Assets/Editor/VisualUpgradeAudit.cs. Baseline: Logs/audit/shot_41_player_hands.png and shot_42_player_hands_side.png. Preserve all input behavior, hand tracking, joint names/indices, controller grip alignment, HandVisual.For/Create/Root/Visible APIs and cleanup. No gameplay changes.
+
+Improve visible hand geometry and shading: anatomically smoother transitions at knuckles/palm/wrist, consistent outward winding and normals, valid tangents and UVs for each submesh, subtle skin normal detail and better distinct skin/nail/sleeve response. Current mesh has no UVs/tangents and recalculates normals independently along hard rings. Keep mobile geometry cost bounded, preserve natural curl and avoid adding per-frame allocations. Use the existing HandMeshBuilder and Build material factories; do not introduce imported models or dependencies. Ensure tests' normals/tangents/bone-weight checks pass and generated material normal maps are actually usable. Avoid shiny plastic skin, oversized nails or sleeve intersection.
+
+Read tests first; coordinator runs Unity and handles integration. Implement within existing APIs and explain checks performed by static inspection plus any remaining visual concerns. No Unity process, git, agents or edits to tests. Finish with Orca worker_done per your preamble.

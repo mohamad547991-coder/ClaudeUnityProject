@@ -1,0 +1,19 @@
+You are worker 04 of a 20-agent visual upgrade for the Unity project at C:\Users\user\Desktop\ClaudeUnityProject. Implement the editor validation harness FIRST, before production visual changes. You own exactly Assets/Editor/VisualUpgradeAudit.cs (and its generated .meta if Unity creates it later). Do not edit any other file.
+
+Project: Unity 6000.6.10f1, URP 17.6, Quest 3S. Read Assets/Editor/SmokeTest.cs and VisualAudit.cs to follow existing play-mode test lifecycle and cleanup conventions. Main scene Assets/Scenes/CuratorStudy.unity. Do NOT run Unity now: coordinator is capturing a baseline and will run your test and report failures.
+
+Create CuratorStudyEditor.VisualUpgradeAudit with a public static Run() entry point, suitable for Unity -batchmode -executeMethod CuratorStudyEditor.VisualUpgradeAudit.Run. It should enter play mode, let the scene settle, stop CustodyEntrance safely as VisualAudit does, then test actual runtime state, write Logs/visual_upgrade/report.txt and exit 0 only when all checks pass and no runtime errors occurred; exit 1 for failures and 2 for watchdog. Use SecurityTrainingTest and restore/clear session state like existing audits. Keep total watchdog <=240 seconds.
+
+Write checks that fail on the CURRENT code for the intended upgrade, while remaining implementation-independent and grounded in visible quality:
+1. Amjad is present and has valid normalized bone weights; every active character and player-hand SkinnedMeshRenderer has normals, tangents (one tangent per vertex), finite coordinates and nonzero normals. Current CharacterAvatar/HandVisual omit tangents.
+2. Amjad Skin and Clothing materials have real normal maps, sensible nonmetallic surfaces and controlled smoothness (skin .20-.48, clothing .12-.48). Eyes have a dedicated material, not the generic Skin material, with smoothness .60-.95. Texture assets need not change.
+3. CharacterMotionLayer is attached to Amjad by type name via GetComponent("CharacterMotionLayer"), avoiding compile-time dependency on a future class.
+4. Lighting includes at least one enabled realtime shadow-casting light relevant to the interview, no more than two such lights in the whole scene, and Mobile quality permits no more than four per-pixel lights. Existing lights all have LightShadows.None.
+5. Active global Volume has post exposure between -.5 and .5 EV, vignette <=.20 if present, Bloom intensity <=.25 if present, and FilmGrain and DepthOfField disabled/absent for the VR presentation.
+6. Build.Mat("VisualUpgradeMetalProbe", ..., .72f, ...) preserves metallic >=.65 instead of current clamp to .15. Do not leave the test material cached: remove it through existing facilities if practical or destroy only the newly-created material after checking. No global cache clearing during a live scene.
+7. At least one lightweight ambient particle system exists with maxParticles <=64 and rateOverTime.constant <=8, no collision modules or shadow-casting particle renderers. This must observe real configured state.
+8. Validate core geometry remains: avatar TriangleCount >25000 && <45000, ExpressionCount >=9, colliders and Arabic interaction remain present. Preserve the current security checks rather than changing their expectations.
+
+Add clear PASS/FAIL descriptions for each check. Tests must fail because intended visual behavior is absent, not because of syntax errors or missing compile-time classes. Handle missing components/materials gracefully with FAIL. Use only installed Unity APIs. Do not create screenshots in this harness (VisualAudit owns those).
+
+When done, report the file and checks. Do not implement production code to make them pass. No Unity process, agents, dependencies, or git operations. Finish through the Orca worker_done protocol in your dispatch preamble.

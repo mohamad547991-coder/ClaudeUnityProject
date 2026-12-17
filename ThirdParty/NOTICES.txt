@@ -1,0 +1,22 @@
+Security Investigation VR 4.0 asset notices
+
+Fictional adult character: MakeHuman mesh, textures, clothing, hair and facial targets.
+CC0 asset sources and notices: MakeHuman-NOTICE.txt and MakeHuman-CC0.txt.
+The supplied user photograph is not used.
+
+Arabic local dialogue outputs: Microsoft Naayf ar-SA, synthesized locally from the
+original fictional script. No Microsoft speech engine/model is distributed.
+See MICROSOFT_NAAYF_ARABIC_VOICE.txt for origin and documentation.
+
+Arabic UI font: Noto Sans Arabic UI Regular, SIL Open Font License 1.1.
+See ArabicUI-NOTICE.txt, NotoArabic-OFL.txt and Unicode-LICENSE.txt.
+
+Online voice: generated at runtime through OpenAI using the user's locally configured
+API account. The service uses the official OpenAI Python SDK (Apache 2.0, dependencies
+installed by the launcher). No SDK environment, API key or pairing token is in the ZIP.
+https://github.com/openai/openai-python
+
+Props, tear geometry, room effects and uneven breathing are procedurally generated.
+The English Vosk/Piper pipeline from v3.0 is not included in the current APK or source
+release. Previous provenance files are historical reference only.
+

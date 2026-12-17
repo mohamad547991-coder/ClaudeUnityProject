@@ -1,0 +1,18 @@
+Arabic UI font: Noto Sans Arabic UI Regular, Version 2.011.
+Copyright 2019 Google LLC. Distributed under the SIL Open Font License 1.1.
+The unchanged font is included in Assets/Resources/Fonts/NotoSansArabicUI-Regular.ttf.
+Official source URLs:
+https://notofonts.github.io/arabic/fonts/NotoSansArabicUI/full/ttf/NotoSansArabicUI-Regular.ttf
+https://github.com/notofonts/arabic
+License: NotoArabic-OFL.txt (the complete upstream license).
+
+Arabic contextual-form lookup in ArabicShaping.cs was generated from the Unicode
+Character Database 14.0.0 single-character presentation-form decomposition data,
+accessed through Python 3.11 unicodedata. Lam-alef ligatures use the normative
+Arabic Presentation Forms-B code points. See Unicode-LICENSE.txt.
+https://www.unicode.org/Public/14.0.0/ucd/UnicodeData.txt
+https://www.unicode.org/reports/tr9/
+The project's plain-text bidi implementation supports implicit Arabic/Latin/number
+runs and paired punctuation. It is not a complete Unicode bidi conformance engine
+for arbitrary embedded/isolate controls or rich-text documents.
+The implementation code is original to this project; no third-party C# shaper is copied.

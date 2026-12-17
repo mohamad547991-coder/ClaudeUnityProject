@@ -1,0 +1,25 @@
+MAKEHUMAN BASE ASSET NOTICE — version 4.9
+
+Geometry, default skeleton/weights, age/gender targets and expression-unit targets:
+MakeHuman Community, CC0 1.0 Universal.
+https://github.com/makehumancommunity/makehuman/tree/master/makehuman/data
+https://github.com/makehumancommunity/makehuman/blob/master/LICENSE.md
+https://github.com/makehumancommunity/makehuman/blob/master/LICENSE.ASSETS.md
+
+System asset pack: CC0 1.0 Universal.
+https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html
+https://files2.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip
+Used: middleage_caucasian_male skin, male_casualsuit03 clothing, shoes01, short02 hair,
+low-poly eyes with brown material, teeth_base, eyebrow001 and eyelashes01.
+Original asset notices credit Data Collection AB, Joel Palmius and Jonas Hauquier.
+The upstream asset headers explicitly dedicate the assets to CC0 (September 2020).
+
+Adaptation: blended generic adult age targets, clothed-body surface masking,
+Unity skin weights and facial blend shapes, seated pose, independently written runtime.
+The CC0 base mesh was generated independently. The user-supplied Amjad Yusuf reference
+photograph is baked into a separate UV-aligned skin texture with a recolored clothing
+texture; it is not part of the MakeHuman source assets.
+No MakeHuman application source code is included in the runtime.
+Generated mesh: Assets/Resources/Character/FictionalAdult.bytes.
+Upstream textures retain their source content; supplemental reference textures are separate.
+Unity generates compressed runtime imports. Source regeneration is optional.

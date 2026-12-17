@@ -1,0 +1,7 @@
+Improve shared architectural detail meshes in C:\Users\user\Desktop\ClaudeUnityProject. You own ONLY Assets/Scripts/InteriorDetails.cs. Do not edit any other file.
+
+Unity 6000.6.10f1, URP 17.6, Quest 3S. Read all callers in InterrogationRoom.cs and PoliceStation.cs and baseline Logs/audit/shot_30_interview_wide.png and shot_33_reception_desk.png. Current clocks/acoustic panels/screens are functional but simple primitives.
+
+Improve the shared WallClock, AcousticPanel and WallScreenOff geometry/material detail: readable clock markers and layered glass/bezel, believable acoustic-panel thickness/fabric edge and slim monitor bezel/screen response. Maintain the existing public method signatures, facing conventions, local origins and approximate sizes so they stay clear of walls and do not require caller changes. No new wall text, no gameplay additions, no animated screens. Keep DesktopScreen behavior and Arabic-related UI assumptions intact.
+
+Favor combined or small meshes with normals/tangents/UVs if textured; avoid dozens of extra primitive draw calls per clock/panel. Use existing Build factories and no per-frame updates. Materials come from existing Build helpers; do not edit shaders or lighting. Coordinator runs Unity. Report exact improvements and any needed screenshot checks. No Unity process, git, agents, tests edits or dependencies. Finish with Orca worker_done per your preamble.

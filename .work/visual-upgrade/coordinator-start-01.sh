@@ -1,0 +1,1 @@
+orca orchestration worker-start --environment local --spec-file .work/visual-upgrade/01-character-review.md --worktree 'id:d5f93af7-26fc-4acb-ae1a-1c38dcd42191::C:\Users\user\Desktop\ClaudeUnityProject::workspace:b1522796-915e-4f3e-9fff-0e6b57e1c72e' --agent opencode --task-title '01 Character visual assessment'

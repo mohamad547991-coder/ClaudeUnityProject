@@ -1,0 +1,7 @@
+Improve close-up interview props in C:\Users\user\Desktop\ClaudeUnityProject. You own ONLY Assets/Scripts/InterviewProps.cs. Do not edit any other file.
+
+Unity 6000.6.10f1, URP 17.6, Quest 3S. Read the complete file and related Grabbable/RayInteractor code, SceneBuilder.cs and InteriorDetails.cs, plus Assets/Editor/VisualUpgradeAudit.cs. Baselines: Logs/audit/shot_02_desk.png, shot_24_desk_file.png, shot_25_held_dossier.png and shot_23_handcuffs.png. The table contains functional case files, evidence/training props, recording equipment and restraints that must remain readable and usable.
+
+Improve visible construction/material detail: paper stack edges, folder cover/binding, recorder housing/grille/buttons, cable routing, training/evidence prop finish and small close-up geometry as supported by existing code. Avoid unrealistic decorative additions and keep each prop recognizable. Preserve names, rigidbodies, colliders, mass, grab offsets, UI text/layout and interaction event wiring. Do not change gameplay or dialogue behavior. No per-frame allocations or imported assets/dependencies.
+
+Use existing Build helpers/material palette and RuntimeAssets ownership. Any new mesh needs valid normals/tangents/UVs when textured. Keep additions limited to details actually visible at conversation distance on Quest. Coordinator handles Unity compilation and screenshots. Report exact visible changes and any risks. No Unity process, git, agents or test edits. Finish with Orca worker_done per your preamble.

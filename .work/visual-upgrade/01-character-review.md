@@ -1,0 +1,9 @@
+You are worker 01 of a 20-agent visual upgrade for the Unity project at C:\Users\user\Desktop\ClaudeUnityProject. Perform a READ-ONLY character visual assessment and report concrete, bounded recommendations to the coordinator.
+
+Context: Unity 6000.6.10f1, URP 17.6, Android Meta Quest 3S target. The scene and avatars are built in C#. The supplied Amjad identity and UV-baked photo appearance must remain recognizable. Aim for believable anatomy, clean skinning, natural skin/eyes/hair/clothing and restrained facial motion. Do not change the detainee scenario, interactions, Arabic text or network code.
+
+Inspect Assets/Scripts/CharacterAvatar.cs, Assets/Scripts/SuspectController.cs, Assets/Scripts/DetaineeReaction.cs, Assets/Editor/CharacterAppearanceBaker.cs, Assets/Shaders/QuestInterior.shader and Assets/Resources/Character/AmjadReference.jpg, AmjadFace.png, AmjadSkin.png. Read existing tests relevant to character geometry before recommending changes.
+
+Deliverable: prioritized recommendations for mesh normals/tangents, material parameters, clothing/hair treatment and an additive CharacterMotionLayer API. Explicitly identify geometry budgets and regression risks visible in the code. Suggest tests for real rendered state, not placeholder type checks.
+
+Constraints: no edits, no new files, no Unity process (the coordinator owns Unity), no agents, no dependencies, no git operations. Keep recommendations within existing Assets files and mobile performance limits. Report concise evidence with paths and exact functions. Finish through the Orca worker_done protocol in your dispatch preamble.

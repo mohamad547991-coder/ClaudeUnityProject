@@ -1,0 +1,19 @@
+Workspace choices (JSON data):
+[
+  {
+    "kind": "worktree",
+    "id": "d5f93af7-26fc-4acb-ae1a-1c38dcd42191::C:\\Users\\user\\Desktop\\ClaudeUnityProject",
+    "path": "C:\\Users\\user\\Desktop\\ClaudeUnityProject",
+    "hostId": "local",
+    "selector": "id:d5f93af7-26fc-4acb-ae1a-1c38dcd42191::C:\\Users\\user\\Desktop\\ClaudeUnityProject"
+  },
+  {
+    "kind": "worktree",
+    "id": "d5f93af7-26fc-4acb-ae1a-1c38dcd42191::C:\\Users\\user\\Desktop\\ClaudeUnityProject::workspace:b1522796-915e-4f3e-9fff-0e6b57e1c72e",
+    "path": "C:\\Users\\user\\Desktop\\ClaudeUnityProject",
+    "hostId": "local",
+    "selector": "id:d5f93af7-26fc-4acb-ae1a-1c38dcd42191::C:\\Users\\user\\Desktop\\ClaudeUnityProject::workspace:b1522796-915e-4f3e-9fff-0e6b57e1c72e"
+  }
+]
+Next step: This command needs your own caller identity; selecting a target workspace cannot supply it.
+Next step: Run the command in your own live Orca terminal with ORCA_TERMINAL_HANDLE preserved.

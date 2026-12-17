@@ -1,0 +1,2 @@
+https://notofonts.github.io/arabic/fonts/NotoSansArabicUI/full/ttf/NotoSansArabicUI-Regular.ttf
+https://github.com/notofonts/arabic

@@ -1,0 +1,262 @@
+{
+  "voice": "Microsoft Naayf",
+  "locale": "ar-SA",
+  "clips": 23,
+  "total_seconds": 175.977,
+  "clipped_samples": 0,
+  "results": [
+    {
+      "id": "name",
+      "seconds": 3.154,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "peak": 0.63901,
+      "rms": 0.07958,
+      "clipped_samples": 0,
+      "sha256": "07204f5d72ff3a2bf02b43d989c09fb58623130f37426c61349aa401f7fb216d"
+    },
+    {
+      "id": "age",
+      "seconds": 3.469,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "peak": 0.80545,
+      "rms": 0.07089,
+      "clipped_samples": 0,
+      "sha256": "0ae5016b08bd9d47c08c5e2ce86b8564fad8cef14b53614fd1437585cdba628e"
+    },
+    {
+      "id": "occupation",
+      "seconds": 7.498,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "peak": 0.81949,
+      "rms": 0.07486,
+      "clipped_samples": 0,
+      "sha256": "c9c9487b0553bcf3d2e475c55a7589521ba33c0278c67ece1aa6870cea06c5d5"
+    },
+    {
+      "id": "welfare",
+      "seconds": 7.738,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "peak": 0.80972,
+      "rms": 0.07466,
+      "clipped_samples": 0,
+      "sha256": "faabdc5ada77d7294d31d186942544ae00093c5a41edb39275547aa657f04f0c"
+    },
+    {
+      "id": "welfare_hurt",
+      "seconds": 8.938,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "peak": 0.93286,
+      "rms": 0.07461,
+      "clipped_samples": 0,
+      "sha256": "98d61be38be79cc4df1dc60ef99c140f0bd50da793813f7ee6379b71ef8ed131"
+    },
+    {
+      "id": "account",
+      "seconds": 9.248,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "peak": 0.86008,
+      "rms": 0.08018,
+      "clipped_samples": 0,
+      "sha256": "b34e0064ca4e1f1c952c7ef38d9d2bac2dd96b4443a9773c331cd2e9d23eaacd"
+    },
+    {
+      "id": "evidence",
+      "seconds": 9.388,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "peak": 0.91821,
+      "rms": 0.08165,
+      "clipped_samples": 0,
+      "sha256": "262f93a7422fd3b6370575bd60ffbf4084126e4c6b782fcae93068d1af02e3cb"
+    },
+    {
+      "id": "calm",
+      "seconds": 7.733,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "peak": 0.89178,
+      "rms": 0.06658,
+      "clipped_samples": 0,
+      "sha256": "0b8643e3573c85897f039ac3f29e80e5e4739b7d3c91b7bfea6192c8e31048a4"
+    },
+    {
+      "id": "distress",
+      "seconds": 7.888,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "peak": 0.93396,
+      "rms": 0.07315,
+      "clipped_samples": 0,
+      "sha256": "54155a2fbc34d650d3870c5ecf71c7e96adf8edd65dd5475bc4a5ad7acb74f2f"
+    },
+    {
+      "id": "unknown",
+      "seconds": 6.693,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "peak": 0.88431,
+      "rms": 0.07942,
+      "clipped_samples": 0,
+      "sha256": "1f3ce1a47f7572b3e38cd826cbf8128ddffa4f785b46d8f74ce6bbfc38b1cf14"
+    },
+    {
+      "id": "greeting",
+      "seconds": 8.323,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "peak": 0.88422,
+      "rms": 0.07085,
+      "clipped_samples": 0,
+      "sha256": "03c6ee3e7acbcb4e1150b7e819556cc45defdfa15b0cf68f8753cd694f97eab8"
+    },
+    {
+      "id": "feelings",
+      "seconds": 7.038,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "peak": 0.9342,
+      "rms": 0.06618,
+      "clipped_samples": 0,
+      "sha256": "c741182940421636339b0ebeb1d34649bf418a39d600e5ffab93f73296ff38ba"
+    },
+    {
+      "id": "feelings_distressed",
+      "seconds": 8.368,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "peak": 0.92261,
+      "rms": 0.07185,
+      "clipped_samples": 0,
+      "sha256": "abe100722cab35c005dea3d3edfaf52a2f6f1b150e2c595656664871accaf87c"
+    },
+    {
+      "id": "water",
+      "seconds": 7.099,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "peak": 0.87799,
+      "rms": 0.07493,
+      "clipped_samples": 0,
+      "sha256": "47836c8138db481743dc09aa9d3af73b474a5665dad39d594b6acb03ae869bdd"
+    },
+    {
+      "id": "break",
+      "seconds": 6.509,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "peak": 0.75476,
+      "rms": 0.07357,
+      "clipped_samples": 0,
+      "sha256": "026f754c7dd3794a5410e7fe87b60594ffa604ec9c717b1ee5a29a8224d08a04"
+    },
+    {
+      "id": "voss",
+      "seconds": 8.268,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "peak": 0.94238,
+      "rms": 0.07776,
+      "clipped_samples": 0,
+      "sha256": "38e1e3f0519ead6223b50f850833a0267396d78ae9dffd1a3c1bca0c4948209a"
+    },
+    {
+      "id": "detention",
+      "seconds": 8.353,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "peak": 0.89337,
+      "rms": 0.07873,
+      "clipped_samples": 0,
+      "sha256": "1c264decc5ef0d3024ab32c7de9c8e65186cd6f1ca2e9a6a1cce404f33feeaa0"
+    },
+    {
+      "id": "welfare_first",
+      "seconds": 9.692,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "peak": 0.85797,
+      "rms": 0.0747,
+      "clipped_samples": 0,
+      "sha256": "8cfcef72a5623fb33151327eed9bfac803272924391a358b2f775a02ffb12868"
+    },
+    {
+      "id": "account_first",
+      "seconds": 5.913,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "peak": 0.79938,
+      "rms": 0.07697,
+      "clipped_samples": 0,
+      "sha256": "6646fad693c03242b037c0f0e01668b55e1557f47748f9aebd881458b5684f56"
+    },
+    {
+      "id": "evidence_missing",
+      "seconds": 8.193,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "peak": 0.92062,
+      "rms": 0.07668,
+      "clipped_samples": 0,
+      "sha256": "e35381a19a4f7112f536463376776f65dc1dea9287c3aa3ee77e245e5754f538"
+    },
+    {
+      "id": "case_closed",
+      "seconds": 8.273,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "peak": 0.90671,
+      "rms": 0.08603,
+      "clipped_samples": 0,
+      "sha256": "5e03076d038885343d2d9597f61987799e189bce1b33d8b595730f842d5df79e"
+    },
+    {
+      "id": "distress_again",
+      "seconds": 8.698,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "peak": 0.9472,
+      "rms": 0.07425,
+      "clipped_samples": 0,
+      "sha256": "03f01889185f773ebf697a18ff9d26c423633a2893eb8030ba2c452903aa3a8a"
+    },
+    {
+      "id": "connection_lost",
+      "seconds": 9.503,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "peak": 0.8132,
+      "rms": 0.08661,
+      "clipped_samples": 0,
+      "sha256": "f50124f27cf474c7ef3a71311b69a4220ab36b8f071e7bfde6d1ea8f899cf6f8"
+    }
+  ]
+}

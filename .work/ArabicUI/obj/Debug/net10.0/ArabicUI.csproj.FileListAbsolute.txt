@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\ClaudeUnityProject\.work\ArabicUI\bin\Debug\net10.0\ArabicUI.exe
+C:\Users\User\Desktop\ClaudeUnityProject\.work\ArabicUI\bin\Debug\net10.0\ArabicUI.deps.json
+C:\Users\User\Desktop\ClaudeUnityProject\.work\ArabicUI\bin\Debug\net10.0\ArabicUI.runtimeconfig.json
+C:\Users\User\Desktop\ClaudeUnityProject\.work\ArabicUI\bin\Debug\net10.0\ArabicUI.dll
+C:\Users\User\Desktop\ClaudeUnityProject\.work\ArabicUI\bin\Debug\net10.0\ArabicUI.pdb
+C:\Users\User\Desktop\ClaudeUnityProject\.work\ArabicUI\obj\Debug\net10.0\ArabicUI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\ClaudeUnityProject\.work\ArabicUI\obj\Debug\net10.0\ArabicUI.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\ClaudeUnityProject\.work\ArabicUI\obj\Debug\net10.0\ArabicUI.AssemblyInfo.cs
+C:\Users\User\Desktop\ClaudeUnityProject\.work\ArabicUI\obj\Debug\net10.0\ArabicUI.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\ClaudeUnityProject\.work\ArabicUI\obj\Debug\net10.0\ArabicUI.dll
+C:\Users\User\Desktop\ClaudeUnityProject\.work\ArabicUI\obj\Debug\net10.0\refint\ArabicUI.dll
+C:\Users\User\Desktop\ClaudeUnityProject\.work\ArabicUI\obj\Debug\net10.0\ArabicUI.pdb
+C:\Users\User\Desktop\ClaudeUnityProject\.work\ArabicUI\obj\Debug\net10.0\ArabicUI.genruntimeconfig.cache
+C:\Users\User\Desktop\ClaudeUnityProject\.work\ArabicUI\obj\Debug\net10.0\ref\ArabicUI.dll

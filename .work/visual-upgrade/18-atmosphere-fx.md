@@ -1,0 +1,7 @@
+Implement a very restrained ambient atmosphere effect for C:\Users\user\Desktop\ClaudeUnityProject. You own ONLY new Assets/Scripts/InterviewAtmosphereFX.cs. Do not edit any other file.
+
+Unity 6000.6.10f1, URP 17.6, Quest 3S. Read SceneBootstrap.cs, InterrogationRoom.cs and Assets/Editor/VisualUpgradeAudit.cs. API: namespace CuratorStudy, public static class InterviewAtmosphereFX { public static void Build(Transform parent); }. Coordinator calls Build after room/station setup. It must be idempotent.
+
+Create one lightweight dust-in-light effect localized above the interview table (room coordinates around x0,y1.3..2.3,z.3), with very low opacity and small particles, total maxParticles <=48 and rateOverTime <=6, no collision, no shadow casting, no lights, no per-frame C# update, no transparent overlapping sheets or fog cards. Use a URP-compatible unlit particle material with correct alpha blending, or a safe fallback supported by the project. Configure texture/mip filtering if using a generated radial sprite and own generated assets through RuntimeAssets. It should be almost imperceptible except in the lamp beam; avoid snow-like bright dots, motion sickness and visual distraction.
+
+Tests inspect maxParticles, emission rate, collisions and shadow state. Ensure those are configured on the actual ParticleSystem instance rather than relying on defaults. No dependency, Unity process, git or agents. Return exact API and performance notes directly to the coordinator.

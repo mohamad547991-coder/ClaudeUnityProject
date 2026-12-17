@@ -1,0 +1,22 @@
+Validation date: 2026-10-07
+Python: 3.11
+OpenAI SDK: 2.54.0 (pinned)
+
+23 local tests passed: protocol HTTP round trip, authenticated voice/speech/reset,
+strict WAV input format/duration, UTF-8 Arabic response, rejected JSON/body size,
+sanitized errors, missing-service health/status, context validation, explicit gated
+procedures, bounded conversation memory, idle expiry, session/provider concurrency,
+random persisted pairing tokens, model refusal rendering and actual SDK request
+serialization through httpx.MockTransport. Billing/quota failures are distinguished
+from ordinary rate limits, remain redacted and do not commit session history.
+
+PowerShell launchers and encrypted credential configuration parsed successfully.
+Windows DPAPI credential round trip and Windows PowerShell launcher loading passed.
+Local service startup and health passed with the provided encrypted credential.
+
+A live Arabic PCM16 mono 16 kHz question was sent through the production HTTP handler
+to OpenAI on 2026-10-07. Transcription returned RateLimitError / HTTP429 with the
+credit_balance_exhausted code in 2.74 seconds. No response text or speech was produced.
+Further live requests were stopped; available API credits are needed to continue.
+Local tests do not prove live Arabic recognition/voice quality or Quest hardware.
+No physical headset was connected. API keys and pairing tokens are excluded from packages.

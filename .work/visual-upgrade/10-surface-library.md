@@ -1,0 +1,9 @@
+Improve procedural surface/material quality for C:\Users\user\Desktop\ClaudeUnityProject. You own ONLY Assets/Scripts/SceneBuilder.cs. Do not edit any other existing file.
+
+Unity 6000.6.10f1, URP 17.6, Quest 3S. Read Assets/Editor/VisualUpgradeAudit.cs and baseline images Logs/audit/shot_30_interview_wide.png, shot_33_reception_desk.png, shot_11_floor_grain.png. Existing Build helpers are used by the entire scene; keep signatures, object/collider behavior and ownership semantics.
+
+Goals: reduce flat/plastic-looking room surfaces, improve oak/floor/plaster/fabric texture scale and restrained natural variation, produce correct tangent-space normals and use metallic/smoothness values correctly. VisualUpgradeAudit checks Build.Mat("VisualUpgradeMetalProbe", ..., .72f, ...) retains metallic >=.65, so remove the artificial .15 clamp while retaining deliberate caller choices. Reflection/specular response should be physically plausible and selective for metals; do not simply enable all probes/specular everywhere if that hurts Quest. Avoid breaking transparent materials, alpha cutout, emission or UV ink.
+
+Keep CPU-generation and texture memory modest: current 916 renderers, 113 materials and 122 bump-mapped renderers. Prefer reusing textures/materials and subtle anti-aliased detail over high-frequency noise that shimmers in VR. Preserve generated texture wrap/mip settings and RuntimeAssets ownership. No new dependencies or per-frame updates. Match existing naming/style and update stale comments you touch.
+
+Coordinator runs Unity and tests. Report changes and integration/performance implications. No Unity process, git, agents or tests edits. Finish with Orca worker_done per your preamble.

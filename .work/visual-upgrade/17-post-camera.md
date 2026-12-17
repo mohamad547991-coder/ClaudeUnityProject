@@ -1,0 +1,9 @@
+Implement neutral VR-friendly post-processing and camera rendering settings for C:\Users\user\Desktop\ClaudeUnityProject. You own ONLY Assets/Scripts/CinematicAtmosphere.cs and Assets/Scripts/PlayerRig.cs (camera setup only). Do not edit any other file.
+
+Unity 6000.6.10f1, URP 17.6, Quest 3S. Read SceneBootstrap.cs, InterrogationRoom.cs, Assets/Settings/Mobile_RPAsset.asset and PC_RPAsset.asset, PlayerRig camera setup and Assets/Editor/VisualUpgradeAudit.cs. Resources/Atmosphere does NOT exist, so CinematicAtmosphere.AddDefaults is active.
+
+Replace the legacy moonlit color treatment with maintained institutional realism: neutral color filter, modest contrast/exposure, restrained saturation, Bloom <=.20, Vignette <=.15. Disable or remove FilmGrain, DepthOfField, SplitToning, and non-neutral LiftGammaGain that create tint/artifacts. Preserve the Build(Transform parent,string profileResourceName) API and apply required values even if a profile asset is later provided, without destroying a shared asset on disk. Handle multiple calls idempotently. Use RenderSettings ambient/fog that preserve depth and readability, not heavy fog or cold tint.
+
+Ensure the URP camera actually enables the intended post-processing on supported desktop/editor presentation while retaining correct Quest stereo behavior, near plane and existing input/camera control. Do not force expensive antialiasing or HDR modes on Quest. No camera shake or changes to locomotion, tracking, interaction, HUD or input. No new dependencies or per-frame allocations.
+
+Read the current visual test's post-exposure/vignette/Bloom/grain/DOF requirements. Coordinator handles Unity and integration. Report exact parameter choices and rendering compatibility concerns. No Unity process, git, agents or test edits. Finish with a direct report; the original task runner is now Kimi Code.

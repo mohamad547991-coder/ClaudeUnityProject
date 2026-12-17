@@ -1,0 +1,33 @@
+{
+  "sampleRate": 22050,
+  "locale": "ar-SA",
+  "input": "C:\\Users\\User\\Desktop\\ClaudeUnityProject\\.work\\ArabicVoiceSetup\\fallback-sample-lines.json",
+  "engine": "Windows System.Speech",
+  "clips": [
+    {
+      "id": "sample_greeting",
+      "bytes": 594400,
+      "text": "مرحباً. اسمي إلياس كورفين. أنا مستعد للإجابة عن أسئلتك. تكلم بوضوح، وسأحاول أن أوضح ما حدث.",
+      "voice": "Microsoft Naayf",
+      "sha256": "415530d79aa6005fe0d119e2d2501ab4440758994287869e35f281875a55a12f"
+    },
+    {
+      "id": "sample_age",
+      "bytes": 316830,
+      "text": "عمري اثنان وأربعون عاماً. كنت أعمل محاسباً في معرض الفنون.",
+      "voice": "Microsoft Naayf",
+      "sha256": "be6d5831079ff01bdf05ebcf3f40919156609036cceb61708747143114e69b73"
+    },
+    {
+      "id": "sample_calm",
+      "bytes": 418024,
+      "text": "حسناً. سأحاول أن أهدأ. من فضلك تكلم بهدوء، وأعطني لحظة لأتذكر.",
+      "voice": "Microsoft Naayf",
+      "sha256": "f4f26dbfd698dfeccd7e2ce2acb523364f3e575a303886d35ff27f4fa18a276c"
+    }
+  ],
+  "bits": 16,
+  "channels": 1,
+  "voice": "Microsoft Naayf",
+  "syntheticVoice": true
+}
